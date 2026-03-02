@@ -1,5 +1,5 @@
 # proxy-connect-dialer-go
-![Status](https://github.com/elastic/proxy-connect-dialer-go/workflows/Go/badge.svg)
+[![Go](https://github.com/elastic/proxy-connect-dialer-go/actions/workflows/go.yml/badge.svg)](https://github.com/elastic/proxy-connect-dialer-go/actions/workflows/go.yml)
 [![GoDoc](https://pkg.go.dev/badge/github.com/elastic/proxy-connect-dialer-go)](https://pkg.go.dev/github.com/elastic/proxy-connect-dialer-go)
 
 proxy-connect-dialer-go is a pure go library with no additional imports that provides a custom dialer which uses the HTTP `CONNECT` method to connect through a proxy.
